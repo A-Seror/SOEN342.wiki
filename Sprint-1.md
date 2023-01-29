@@ -2,4 +2,16 @@
 Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
 * Reviewed the project description
-* Split the work evenly
+* Split the tasks evenly
+# Meeting #2: Date: Jan 21th, 2022 9:00 PM
+Attendees: Ahmad, Abdelrahman, Saad, and Marc
+
+* Reviewed the work together
+* Task 1 done
+* Task 2 done
+* Task 3 done
+# Meeting #3: Date: Jan 27th, 2022 9:00 PM
+Attendees: Ahmad, Abdelrahman, Saad, and Marc
+
+* Reviewed the work together
+* Task 4 done
