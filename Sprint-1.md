@@ -3,6 +3,7 @@ Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
 * Reviewed the project description
 * Split the tasks evenly
+* Scheduled scrum meeting for next upcoming weeks
 # Meeting #2: Date: Jan 22th, 2022 9:00 PM
 Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
