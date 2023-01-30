@@ -3,10 +3,10 @@ Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
 * Reviewed the project description
 * Split the tasks evenly
-# Meeting #2: Date: Jan 21th, 2022 9:00 PM
+# Meeting #2: Date: Jan 22th, 2022 9:00 PM
 Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
-* Reviewed the work together
+* Questions and clarifications we needed from the TA
 * Task 1 done
 * Task 2 done
 * Task 3 done
@@ -15,3 +15,4 @@ Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
 * Reviewed the work together
 * Task 4 done
+* Briefly discussed our plan for sprint 2
