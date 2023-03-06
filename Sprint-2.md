@@ -1,10 +1,9 @@
 # Meeting #1: Date: Feb 2th, 2023 9:00 PM
 Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
-* Reviewed the project description
 * Reviewed sprint 1 feedback
+* Reviewed sprint 2 requirements
 * Split the tasks evenly
-* Scheduled scrum meeting for next upcoming weeks
 * Duration: 20 mins
 # Meeting #2: Date: Feb 22th, 2023 9:00 PM
 Attendees: Ahmad, Abdelrahman, Saad, and Marc
