@@ -1,4 +1,4 @@
-# Meeting #1: Date: March 16th, 2023 9:00 PM
+# Meeting #1: Date: Mar 16th, 2023 9:00 PM
 Attendees: Ahmad, Abdelrahman, Saad, and Marc
 
 * Reviewed sprint 2 feedback
